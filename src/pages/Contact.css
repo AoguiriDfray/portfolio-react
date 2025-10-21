@@ -1,0 +1,6 @@
+.contact .form-control:focus {
+  box-shadow: 0 0 0 .2rem rgba(13, 110, 253, .25);
+}
+.contact{
+    background-color:rgb(0, 105, 255,0.5) ;
+}

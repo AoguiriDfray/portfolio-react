@@ -1,0 +1,13 @@
+.works img {
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+.works img:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.works .card {
+  overflow: hidden;
+  border-radius: 10px;
+}
